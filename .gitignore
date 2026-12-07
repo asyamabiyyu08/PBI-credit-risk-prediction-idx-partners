@@ -1,0 +1,8 @@
+# data & artefak besar
+data/loan_data_2007_2014.csv
+data/*.zip
+models/
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
